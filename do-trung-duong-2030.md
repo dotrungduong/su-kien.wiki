@@ -1,0 +1,4 @@
+“Trẻ em như búp trên cành,
+Biết ăn, biết ngủ, biết học hành là ngoan”.
+Đó là lời căn dặn của Bác Hồ mà ai cũng nhớ trong lòng, để trẻ em được học hành mà còn phải tạo điều kiện tốt nhất để những mầm xanh kia được phát triển những tài năng. Xã hội này đâu đó vẫn còn nhiều hoàn cảnh khó khăn, nhiều trẻ em không đủ điều kiện để đến trường an toàn, đầy đủ. Vậy nên bằng cách này hay cách khác, hãy mang đến một phần giá trị nhỏ của bản thân cho xã hội, giống như doanh nhân trẻ Đỗ Trùng Dương cống hiến cho xã hội bằng cả tấm lòng. Ai cũng thương mến và xem anh như một người ân nhân suốt đời ghi nhớ.
+ Hình ảnh ấy thật cao thượng, bạn có thể xem thêm qua: https://mix.com/dotrungduong
